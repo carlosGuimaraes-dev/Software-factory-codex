@@ -1,7 +1,25 @@
 # Software Factory para Codex CLI
 
 Adaptação da [Software Factory v2 de ZazenCodes](https://github.com/zazencodes/zazencodes-season-3/tree/a6a3ba398ec91655f1232fee6c2540b6f3033839/src/software-factory-claude-code-v2).
-A fábrica transforma issues do GitHub em pull requests. A instalação no repositório de destino segue o [guia de instalação](INSTALL.md).
+A fábrica transforma issues do GitHub em pull requests.
+
+## Instalação com o Codex
+
+Na raiz do projeto que vai receber a fábrica, execute no terminal
+
+```bash
+codex 'Instale a Software Factory neste projeto seguindo o INSTALL.md de https://github.com/carlosGuimaraes-dev/Software-factory-codex. Use gh repo clone em uma pasta temporária.'
+```
+
+Se o Codex já estiver aberto no projeto, cole apenas o texto abaixo
+
+```text
+Instale a Software Factory neste projeto seguindo o INSTALL.md de https://github.com/carlosGuimaraes-dev/Software-factory-codex. Use gh repo clone em uma pasta temporária.
+```
+
+Escolha apenas uma das opções. O Codex adapta os testes ao projeto e valida a instalação localmente, sem publicar alterações nem iniciar a fila. O GitHub CLI (`gh`) precisa estar autenticado com acesso de leitura ao repositório de origem. Não é necessário baixar o ZIP.
+
+O [guia de instalação](INSTALL.md) detalha as verificações e a ativação no GitHub.
 
 ## Como funciona
 
